@@ -45,6 +45,7 @@ The integration is off by default. Configure it with the [policy-context guide](
 | Prepare CSVs and label vocabularies | [Import inventory](https://github.com/redbarron23/obs-agent/blob/main/docs/importing.md) |
 | Understand suggestions, abstention and drift | [Label inference](https://github.com/redbarron23/obs-agent/blob/main/docs/label-inference.md) |
 | Use REST, CLI or Docker | [Interfaces](https://github.com/redbarron23/obs-agent/blob/main/docs/api.md) |
+| Run obs-agent and RAG together locally | [Docker Compose simulation](https://github.com/redbarron23/obs-agent/wiki/Docker-Compose) |
 | Understand approvals, revocations and collaboration | [Decision storage](https://github.com/redbarron23/obs-agent/blob/main/docs/decision-storage.md) |
 | Operate and recover the app | [Operations](https://github.com/redbarron23/obs-agent/blob/main/docs/operations.md) · [Backup and restore](https://github.com/redbarron23/obs-agent/blob/main/docs/backup-restore.md) |
 | Assess quality and contribute | [Evaluation](https://github.com/redbarron23/obs-agent/blob/main/docs/evaluation.md) · [Testing](https://github.com/redbarron23/obs-agent/blob/main/docs/testing.md) · [Architecture](https://github.com/redbarron23/obs-agent/blob/main/docs/architecture.md) |
@@ -52,6 +53,6 @@ The integration is off by default. Configure it with the [policy-context guide](
 
 ## Future direction
 
-Use the [open-source roadmap board](https://github.com/users/redbarron23/projects/2) for current status and priorities. Planned work includes real-service integration CI, a versioned retrieval contract, retained policy evidence, billing imports, cost/runbook guidance and searchable review history.
+Use the [open-source roadmap board](https://github.com/users/redbarron23/projects/2) for current status and priorities across integration compatibility, retained policy evidence, billing imports, runbook guidance and searchable review history.
 
 Issues on the board describe proposed work, not features guaranteed to be available. Implementation details and setup instructions should be updated in the repository guides first.
