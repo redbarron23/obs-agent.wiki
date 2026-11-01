@@ -4,6 +4,8 @@ obs-agent imports cloud inventories, explains label suggestions, records human d
 
 This wiki is a starting point. The [repository README](https://github.com/redbarron23/obs-agent#readme) and versioned guides linked below are the maintained implementation reference.
 
+Start with [Label review in plain English](https://github.com/redbarron23/obs-agent/blob/cf2116199cd7eae50aa5c39079c22445fdb1d4f8/docs/five-minute-demo.md#label-review-in-plain-english): an equipment-sticker analogy, accept/reject/override, and a short explain-it-yourself exercise.
+
 ## Get started
 
 Requirements: Python **3.11+** and [uv](https://docs.astral.sh/uv/).
